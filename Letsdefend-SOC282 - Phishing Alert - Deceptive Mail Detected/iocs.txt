@@ -1,0 +1,15 @@
+File Hash (SHA256):
+cd903ad2211cf7d166646d75e57fb866000f4a3b870b5ec759929be2fd81d334
+
+Malicious Files:
+free-coffee.zip
+Coffee.exe
+
+Sender Email:
+free@coffeeshooopp.com
+
+Malicious Domain:
+coffeeshooopp.com
+
+SMTP IP:
+103.80.134.63
