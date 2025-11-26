@@ -1,0 +1,21 @@
+Indicators of Compromise (IOCs)
+
+1. Malicious File
+
+	File Name: ORDER SHEET & SPEC.xlsm
+
+	File Hash: 7bcf88c0bbe3b29bf19d877c4596a8d4
+
+2. Malicious URLs
+
+	http://stylefix.co/guillotine-cross/CTRNOQ/
+
+3. Malicious IP Addresses
+
+	35.189.10.17
+
+	177.53.143.89
+
+4. Malicious Command
+
+	Base64 Encoded PowerShell Downloader executed via Excel macro
